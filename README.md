@@ -34,6 +34,7 @@ http://data.okfn.org/tools/validate
 - [json-schema](http://json-schema.org/) – describes your JSON data format
 - [is-my-json-valid](https://www.npmjs.com/package/is-my-json-valid) – A JSONSchema validator that uses code generation to be extremely fast
 - [jsonlint](https://github.com/zaach/jsonlint) – A JSON parser and validator with a CLI
+- [Unique Interface file-review example](https://github.com/uniqueopensource/unique-interface#review-and-download-a-file) – A runnable Python example for building a browser file-review UI with an upload, a review summary, and an optional downloadable result.
 
 ## visualizing diffs of data:
 - [daff](http://paulfitz.github.io/daff/) – a tool for easily comparing tabular data
